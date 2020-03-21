@@ -4,11 +4,26 @@
 
 ### What will it do
 - Date climbed - from device clock
-- Store picture with GPS coords
-- Read data from picture: Name, difficulty, route's set date
-- Form GPS get the loocation => gym
-- Manula input: number of takes, lead / top rope, complete or not
+- Store picture with GPS coordinates
+- Read data from picture: Name, difficulty, the route's set date
+- Form GPS get the location => gym
+- Manual input: number of takes, lead / top rope, complete or not
 - Use local db for first (SQL lite maybe but whatever)
+
+### user stories
+as a user, I want
+
+* to download the app
+#### record
+* my app to recognize a location where I am at (in Calgary)
+* to be able to select one of four locations manually 
+* to OCR scan a route (difficulty, route name) 
+* to enter the number of takes
+#### view
+* to review my climbing history:
+a list what can be filtered based on date, location, route name, difficulty
+* to review statistics
+ 
 
 2 - 6 / week
 
