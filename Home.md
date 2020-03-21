@@ -2,13 +2,13 @@
 
 ## Climbing App (TBD)
 
-What will it do
-Date climbed - from device clock
-Store picture with GPS coords
-Read data from picture: Name, difficulty, route's set date
-Form GPS get the loocation => gym
-Manula input: number of takes, lead / top rope, complete or not
-Use local db for first (SQL lite maybe but whatever)
+### What will it do
+- Date climbed - from device clock
+- Store picture with GPS coords
+- Read data from picture: Name, difficulty, route's set date
+- Form GPS get the loocation => gym
+- Manula input: number of takes, lead / top rope, complete or not
+- Use local db for first (SQL lite maybe but whatever)
 
 2 - 6 / week
 
