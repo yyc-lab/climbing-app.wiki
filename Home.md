@@ -1,6 +1,6 @@
-Meeting 2020.03.07
+# Meeting 2020.03.07
 
-Climbing App (TBD)
+## Climbing App (TBD)
 
 What will it do
 Date climbed - from device clock
