@@ -22,8 +22,7 @@ as a user, I want
 #### view
 * to review my climbing history:
 a list what can be filtered based on date, location, route name, difficulty
-* to review statistics
- 
+* week by week statistics
 
 2 - 6 / week
 
