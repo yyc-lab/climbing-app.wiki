@@ -17,7 +17,7 @@ as a user, I want
 #### record
 * my app to recognize a location where I am at (in Calgary)
 * to be able to select one of four locations manually 
-* to OCR scan a route (difficulty, route name) 
+* to OCR scan a route (color, difficulty, route name) 
 * to enter the number of takes
 #### view
 * to review my climbing history:
